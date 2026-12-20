@@ -8,7 +8,11 @@ A [Claude Code](https://claude.com/claude-code) skill that turns one bug into a 
 
 Install:
 
-'''/plugin marketplace add dAVinci080/kinfind-q'''
-'''/plugin install kinfind-qa@kinfind-qa'''
+'''
+/plugin marketplace add dAVinci080/kinfind-q
+'''
+'''
+/plugin install kinfind-qa@kinfind-qa
+'''
 
 If it helped you, let it share what it learned: every merged lesson makes everyone's copy better.
